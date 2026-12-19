@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Party Photos & Guestbook — Tadashi-san</title>
+  <style>
+    body {
+      background-color: #1a1c1e;
+      color: #f4f4f4;
+      font-family: 'Courier New', Courier, monospace;
+      text-align: center;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .nav-bar {
+      margin-bottom: 20px;
+    }
+    .ascii-btn {
+      display: inline-block;
+      color: #f5b800;
+      text-decoration: none;
+      border: 2px solid #f5b800;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-weight: bold;
+      background-color: #25282c;
+      transition: 0.2s;
+    }
+    .ascii-btn:hover {
+      background-color: #f5b800;
+      color: #1a1c1e;
+    }
+    h1, h2 {
+      color: #f5b800;
+      margin-top: 25px;
+      margin-bottom: 10px;
+    }
+    .section-box {
+      width: 100%;
+      max-width: 720px;
+      background-color: #232629;
+      border: 2px dashed #555;
+      border-radius: 10px;
+      padding: 20px;
+      margin-bottom: 30px;
+      box-sizing: border-box;
+    }
+    .photo-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      align-items: center;
+    }
+    .photo-grid img {
+      max-width: 100%;
+      width: 650px;
+      border: 3px solid #f5b800;
+      border-radius: 8px;
+    }
+    iframe {
+      width: 100%;
+      border: none;
+      border-radius: 8px;
+      background-color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="nav-bar">
+    <a href="index.html" class="ascii-btn">[ ⬅ BACK TO MAIN PAGE ]</a>
+  </div>
+
+  <!-- ================= PARTY PHOTOS SECTION ================= -->
+  <h2>[ 📷 PARTY PHOTOS ]</h2>
+  <div class="section-box">
+    <p style="color: #cccccc;">[ Party photos uploading soon — check back after the celebration! ]</p>
+
+    <div class="photo-grid">
+      <!-- AFTER THE PARTY: Upload your photos to GitHub, then delete the placeholder <p> above and add lines like this: -->
+      <!-- <img src="party1.jpg" alt="Party Photo 1"> -->
+      <!-- <img src="party2.jpg" alt="Party Photo 2"> -->
+    </div>
+  </div>
+
+  <!-- ================= SIGN GUESTBOOK SECTION ================= -->
+  <h2>[ ✍️ SIGN TADASHI-SAN'S GUESTBOOK ]</h2>
+  <div class="section-box">
+    <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSeWDB2yblbwKw63cK2QAjo09CbW4ZQJS3yVDO-KzQR2pmQU1A/viewform?embedded=true" height="540">Loading…</iframe>
+  </div>
+
+  <!-- ================= LIVE MESSAGES WALL ================= -->
+  <h2>[ 💬 MESSAGES FROM THE CREW ]</h2>
+  <div class="section-box">
+    <p style="font-size: 0.85rem; color: #aaaaaa; margin-top: 0;">(Refresh the page after submitting to see your message appear below!)</p>
+    <iframe src="https://google.com" height="400"></iframe>
+  </div>
+
+</body>
+</html>
